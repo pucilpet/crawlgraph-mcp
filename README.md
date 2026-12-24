@@ -1,4 +1,6 @@
 # crawlgraph-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pucilpet-crawlgraph-mcp-7bcf35fb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pucilpet-crawlgraph-mcp-7bcf35fb)
+
 
 Five MCP tools for backlink research using [CrawlGraph](https://crawlgraph.com)
 and Common Crawl snapshots: `backlinks`, `backlink_changes`, `gap_analysis`,
